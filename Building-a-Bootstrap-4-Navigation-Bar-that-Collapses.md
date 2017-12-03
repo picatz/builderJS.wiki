@@ -1,4 +1,6 @@
-We can use `builderJS` with frameworks like [Bootstrap](https://getbootstrap.com/) to build awesome user interfaces! In this example, we'll walk through how to build a simple Bootstrap Navigation.
+We can use `builderJS` with frameworks like [Bootstrap](https://getbootstrap.com/) to build awesome user interfaces! In this example, we'll walk through how to build a simple Bootstrap [Navigation](https://getbootstrap.com/docs/4.0/components/navbar/).
+
+> 📸 How about some example screenshots?
 
 It will look like this:
 
